@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "id": "A4_ALL_ALIGNED",
+    "strategy": "tile",
+    "title": "A4 8-warp grouped kernel extended to all m>=234 aligned Linears",
+    "config": {
+      "bm": 32,
+      "bn": 128,
+      "bk": 32,
+      "warps": 8,
+      "stages": 2,
+      "group_m": 4,
+      "scope": "all_m>=234"
+    }
+  },
+  "source_sha256": {
+    "compat_unique.py": "1b3e6eb54d373210cfa6807cdcb15fa2579dfc929dd59f14c6c69427663e318d",
+    "diffusion_graph.py": "ef8023eded5d4b5e78171f8379261c5c9362364055f1b39194c4e78adbba0b7a",
+    "diffusion_reuse.py": "59da3f77cd3bd59e98420be1c209b77850f8516c3484b0ef69f128d61be416bc",
+    "lai_triangle_musa.py": "e61f061b55d20c1c37c7ae40a1c41216fcfba26db1b4f70332ad565f647742cf",
+    "linear_rhs_layout.py": "2b4bd1cac5596ef8ac08d0c6c23b6be5bc42f4c8df960e69231ecbfa74b338c5",
+    "mul_metadata.py": "91405968626852c2591f69eeffa5904ae0d8e5ee84586e8c02142caa94365465",
+    "packed_projections.py": "c51b82489c44cda5aa777c39dbc212a63d759f7357543b5785462d96dbb27a4d",
+    "reference_geometry.py": "2f985f652bfa77d092216d47b5fe557286db207b66bbb71ca4887191fc903d5c",
+    "repository_adapter.py": "81b26ec381398c1a5bb7100f5883e282a2fc1bab56b2476bec206c7b12e28b2a",
+    "run_repository_candidate.py": "a15bc105026d8e0e965593a3d2f761b6d387234e5301c222046dbefc76dd4bd0",
+    "scatter_floor.py": "319256b7dc43fabaa4c43c9181b0a175a9e5f50301baab3b1a2b22193c858b00",
+    "stage_probe.py": "861f195e336f51a2c0f7696589cc5ab398a34817eb7aaf9280e9e7003dd00348",
+    "token_linear_kernel.py": "bf9803fc95dea96bb37c16a4b858b03c0cfdd4d26ab20ea5aa4103d2538789c5",
+    "赖冠熹TriAttention/triangle_attention.py": "e60e132fdd46578e76b32063958c703a182b7ab6386491d489381ab584cdbfca"
+  },
+  "validation": "Python syntax checked; GPU validation via run_repository_candidate.py"
+}
